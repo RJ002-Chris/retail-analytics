@@ -1,0 +1,6 @@
+SKU_ID,SKU_Name,Size_CC,Cost_Per_Case,List_Price,Cases_Per_Pallet
+BEV-300CC-STD,Beverage 300CC Standard,300,85.0,120.0,48
+BEV-300CC-PRM,Beverage 300CC Premium,300,110.0,160.0,48
+BEV-650CC-STD,Beverage 650CC Standard,650,140.0,195.0,24
+BEV-650CC-PRM,Beverage 650CC Premium,650,175.0,250.0,24
+BEV-1000CC-STD,Beverage 1000CC Standard,1000,200.0,280.0,16

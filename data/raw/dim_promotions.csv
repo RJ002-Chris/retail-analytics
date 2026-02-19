@@ -1,0 +1,6 @@
+Promo_ID,Promo_Name,Buy_Qty,Free_Qty,Discount_Pct
+NONE,No Promotion,0,0,0.0
+P12+1,12+1 Free,12,1,0.0
+P20+2,20+2 Free,20,2,0.0
+DISC5,5% Volume Discount,0,0,0.05
+DISC10,10% Volume Discount,0,0,0.1
